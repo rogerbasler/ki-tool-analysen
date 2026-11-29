@@ -16,6 +16,7 @@
   {{ week.zusammenfassung|rich }}
   {% if week.highlights %}<ul class="highlights">{% for h in week.highlights %}<li>{{ h }}</li>{% endfor %}</ul>{% endif %}
   {% if week.show_trend %}<p class="trend"><strong>{{ T.trend }}:</strong> {{ week.trend }}</p>{% endif %}
+  {% if week.updates %}<ul class="updates">{% for u in week.updates %}<li><strong>{{ T.updated }} {{ u.date_text }}, {{ u.tool }}:</strong> {{ u.text }}</li>{% endfor %}</ul>{% endif %}
 </section>
 {% endif %}
 

@@ -140,11 +140,11 @@ MD_LABELS = {
     "de": dict(title="KI-Tool-Analysen KW {kw}/{jahr}", date="Datum", period="Recherchezeitraum", summary="Wochenzusammenfassung",
                trend="Trend", cat="Kategorie", rel="Relevanz", relfull="Relevanzbewertung", web="Website", signal="Aktualitätssignal",
                short="Kurzbeschreibung", scen="Nutzungsszenarien", price="Pricing", priv="Datenschutz", pro="Stärken",
-               con="Schwächen", verdict="Einschätzung für die Praxis", sources="Quellen", suffix=""),
+               con="Schwächen", verdict="Einschätzung für die Praxis", sources="Quellen", update="Update vom", suffix=""),
     "en": dict(title="AI Tool Reviews, week {kw}/{jahr}", date="Date", period="Research period", summary="Weekly summary",
                trend="Trend", cat="Category", rel="Relevance", relfull="Relevance rating", web="Website", signal="Signal this week",
                short="Short description", scen="Use cases", price="Pricing", priv="Data protection", pro="Strengths",
-               con="Weaknesses", verdict="Practical assessment", sources="Sources", suffix=".en"),
+               con="Weaknesses", verdict="Practical assessment", sources="Sources", update="Update of", suffix=".en"),
 }
 
 
@@ -158,6 +158,8 @@ def export_markdown(w, lang):
     L += [f"- {h}" for h in w.get("highlights") or []]
     if w.get("trend"):
         L += ["", f"**{m['trend']}:** {w['trend']}"]
+    for u in w.get("updates") or []:
+        L += ["", f"**{m['update']} {date_text(u['datum'], lang)}, {u['tool']}:** {u['text']}"]
     L += ["", f"| {m['cat']} | Tool | {m['rel']} |", "|---|---|---:|"]
     L += [f"| {CAT_LABEL[lang][t['kategorie']]} | {t['name']} | {score(t.get('bewertung'), lang)}/10 |" for t in w["tools"]]
     sources = []
@@ -179,6 +181,9 @@ def export_markdown(w, lang):
         for q in t.get("quellen") or []:
             if q not in sources:
                 sources.append(q)
+    for u in w.get("updates") or []:
+        if u.get("quelle") and u["quelle"] not in sources:
+            sources.append(u["quelle"])
     if sources:
         L += ["", "---", "", f"## {m['sources']}", ""] + [f"- {q}" for q in sorted(sources, key=str.lower)]
     rel = f"archiv/data/ki-tool-analysen-{w['datum']}{m['suffix']}.md"
@@ -201,6 +206,8 @@ def prepare(w, lang):
         t["anchor"] = a
         t["search"] = " ".join(filter(None, [t.get("name"), CAT_LABEL[lang].get(t.get("kategorie"), ""),
                                              t.get("kurzbeschreibung"), (t.get("beschreibung") or "")[:400]]))
+    for u in w.get("updates") or []:
+        u["date_text"] = date_text(u["datum"], lang)
     hl = w.get("highlights") or []
     w["show_trend"] = bool(w.get("trend")) and w["trend"] not in " ".join(hl) and not any(h.lower().startswith("trend") for h in hl)
     rated = [t["bewertung"] for t in w["tools"] if t.get("bewertung") is not None]
@@ -216,6 +223,10 @@ def localize_en(de, overlay):
         w.pop(k, None)
     for k in TEXT_FIELDS_WEEK:
         w[k] = overlay.get(k, "" if k != "highlights" else [])
+    ov_ups = overlay.get("updates") or []
+    for i, u in enumerate(w.get("updates") or []):
+        u["text"] = ov_ups[i]["text"] if i < len(ov_ups) and ov_ups[i].get("text") else ""
+    w["updates"] = [u for u in w.get("updates") or [] if u["text"]]
     full = overlay.get("umfang", "voll") == "voll"
     w["partial"] = not full
     ov_tools = {t["name"]: t for t in overlay.get("tools", [])}

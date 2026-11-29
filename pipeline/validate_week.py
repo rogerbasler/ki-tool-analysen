@@ -87,6 +87,42 @@ def validate_en(de, path, E, W):
                 E(f"{p}: {msg} -> \"...{txt[max(0, m.start() - 30):m.end() + 30]}...\"")
 
 
+def validate_updates(w, path, E, W):
+    """Optionales Feld 'updates': Nachträge nach Erscheinen der Ausgabe (DE und EN gleich viele Einträge)."""
+    ups = w.get("updates")
+    if ups is None:
+        return
+    if not isinstance(ups, list) or not ups:
+        E("updates: muss eine nicht leere Liste sein (oder ganz fehlen)")
+        return
+    names = [t.get("name") for t in w.get("tools", [])]
+    last = ""
+    for i, u in enumerate(ups):
+        for k in ("datum", "tool", "text", "quelle"):
+            if not u.get(k):
+                E(f"updates[{i}]: Feld fehlt: {k}")
+        try:
+            d = dt.date.fromisoformat(u.get("datum", ""))
+            if d < dt.date.fromisoformat(w["datum"]) - dt.timedelta(days=1):
+                E(f"updates[{i}]: datum liegt vor der Ausgabe")
+        except Exception:  # noqa: BLE001
+            E(f"updates[{i}]: datum ungültig")
+        if u.get("datum", "") < last:
+            E(f"updates[{i}]: Einträge müssen zeitlich aufsteigend sein")
+        last = u.get("datum", "")
+        if u.get("tool") not in names:
+            E(f"updates[{i}]: tool {u.get('tool')!r} ist keines der sechs Tools dieser Ausgabe")
+        if len(u.get("text", "")) > 260:
+            E(f"updates[{i}]: text hat {len(u['text'])} Zeichen, höchstens 260 (passt sonst nicht auf die Story)")
+        if u.get("quelle") and not re.search(r"https://", u["quelle"]):
+            E(f"updates[{i}]: quelle braucht eine URL (APA 7)")
+    en_path = os.path.join(os.path.dirname(path), "en", os.path.basename(path))
+    if os.path.exists(en_path):
+        en_ups = json.load(open(en_path, encoding="utf-8")).get("updates") or []
+        if len(en_ups) != len(ups) or any(not x.get("text") for x in en_ups):
+            E("EN: updates braucht gleich viele Einträge wie DE, je mit 'text'")
+
+
 def texts(obj, path=""):
     if isinstance(obj, str):
         yield path, obj
@@ -95,7 +131,7 @@ def texts(obj, path=""):
             yield from texts(x, f"{path}[{i}]")
     elif isinstance(obj, dict):
         for k, v in obj.items():
-            if k in ("url", "quellen", "datum", "markdown"):
+            if k in ("url", "quellen", "quelle", "datum", "markdown"):
                 continue
             yield from texts(v, f"{path}.{k}" if path else k)
 
@@ -182,6 +218,7 @@ def main(path):
         elif any(k[:6] and r.startswith(k[:6]) for r in recent):
             W(f"{t['name']}: ähnlicher Name in den letzten Wochen; nur zulässig, wenn es ein signifikantes Update ist (im Feld 'signal' benennen)")
 
+    validate_updates(w, path, E, W)
     validate_en(w, path, E, W)
 
     for x in warnings:

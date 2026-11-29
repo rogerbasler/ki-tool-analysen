@@ -11,7 +11,7 @@ Die Website wird ausschliesslich aus `data/weeks/*.json` (DE) und `data/weeks/en
    - `pip install --break-system-packages -r pipeline/requirements.txt` (falls Jinja2/Markdown fehlen)
    - Datum = heutiger Sonntag (Europe/Zurich), `DATUM=YYYY-MM-DD`, KW = ISO-Kalenderwoche dieses Datums.
      Läuft der Wochenlauf an einem anderen Tag (z. B. vorgezogen am Samstag), gilt der nächstfolgende Sonntag als Datum; recherchiert wird über die sieben Tage bis heute.
-   - Existiert `data/weeks/$DATUM.json` bereits, ist die Woche erledigt: nichts tun, kurz melden, Ende.
+   - Existiert `data/weeks/$DATUM.json` bereits, wird keine neue Ausgabe erstellt. Dann gilt der Abschnitt "Update-Lauf" weiter unten.
    - Letzte Ausgaben ansehen, damit sich keine Tools wiederholen: `ls data/weeks | tail -6` und die Tool-Namen darin.
 
 2. **Recherche (Zeitraum: die sieben Tage bis heute)**
@@ -67,6 +67,36 @@ Die Website wird ausschliesslich aus `data/weeks/*.json` (DE) und `data/weeks/en
 
 9. **Abschluss**: kurze Meldung mit KW, den sechs Tools samt Bewertung und den Links https://tools.fragroger.ai und https://tools.fragroger.ai/en/.
 
+## Update-Lauf (Ausgabe existiert bereits)
+
+Von Roger am 29.11.2026 als dauerhafte Regel freigegeben. Gilt für jeden Lauf am Ausgabesonntag, bei dem die Wochendatei schon existiert.
+
+1. **Prüfen**: Für jedes der sechs Tools nachsehen, ob sich seit der Erstellung der Ausgabe (Zeitpunkt des Commits "Weekly update")
+   bzw. seit dem letzten Eintrag in `updates` etwas geändert hat: Website, Preisseite, Release Notes bzw. Changelog, Statusseite des Anbieters,
+   dazu eine Websuche nach Meldungen der letzten 48 Stunden.
+2. **Schwelle**: Ein Update liegt nur vor bei einer inhaltlichen Änderung an einem der sechs Tools, die eine Aussage der Ausgabe
+   verändert: Preis oder Plan, neue Version mit Funktionsänderung, Verfügbarkeit (Region, Plan, Beta zu allgemein verfügbar),
+   Datenschutz oder Vertragsbedingungen, Sicherheitsvorfall, Einstellung. Beleg: eine offizielle Quelle des Anbieters oder zwei
+   voneinander unabhängige redaktionelle Quellen. Kein Update sind weitere Berichte über den bekannten Launch, Gerüchte, einzelne
+   Forenbeiträge, Meldungen ohne benannte Quelle und Rabattaktionen, die schon in der Ausgabe stehen. Im Zweifel kein Update.
+   Die sechs Tools werden nie ausgetauscht.
+3. **Kein Update**: nichts an Website und Instagram ändern, still enden (keine Nachricht, keine Mail, kein Push).
+4. **Update**: höchstens ein Update pro Lauf und höchstens zwei pro Ausgabe.
+   - In `data/weeks/$DATUM.json` die betroffenen Felder des Tools korrigieren (`pricing`, `datenschutz`, `signal` usw.; `bewertung` nur,
+     wenn die Änderung sie trägt) und im Feld `updates` einen Eintrag anhängen:
+     `{"datum": "YYYY-MM-DD", "tool": "Name wie in tools", "text": "Was sich geändert hat und was daraus folgt, höchstens 260 Zeichen.", "quelle": "APA 7 mit URL"}`.
+     Die Quelle zusätzlich in `quellen` des Tools aufnehmen.
+   - In `data/weeks/en/$DATUM.json` dieselben Felder übersetzen und `updates` mit gleich vielen Einträgen führen: `{"text": "..."}`.
+   - Schreibregeln wie immer. `python3 pipeline/validate_week.py`, `python3 pipeline/build_site.py`,
+     Commit "Update: KW $KW - $DATUM (Toolname)", Push. Die Website zeigt den Nachtrag unter der Wochenzusammenfassung mit Datum.
+   - Befund im Rechercheprotokoll der Woche unter "Nachprüfung" festhalten, auch wenn kein Update daraus wird.
+5. **Update-Story**: `python3 pipeline/make_stories.py --update data/weeks/$DATUM.json` erzeugt eine einzelne Story
+   (`..._update-N.png`, N = Nummer des Eintrags in `updates`). Ansehen und prüfen wie die Wochen-Stories. Über die Meta Business Suite
+   ausschliesslich auf @fragroger posten, Link-Sticker https://tools.fragroger.ai auf dem gestrichelten Feld, wenn der Dialog das anbietet.
+   Die drei Wochen-Stories werden bei einem Update nie erneut gepostet. Nach sichtbarer Bestätigung
+   `data/instagram/$DATUM.update-N.posted` anlegen, committen ("Instagram update story posted: KW $KW, Update N") und pushen.
+   Existiert diese Datei, ist die Update-Story gepostet: nie doppelt. Fehlt sie zu einem vorhandenen Eintrag, holt der nächste Lauf nur das Posten nach.
+
 ## Schema `data/weeks/YYYY-MM-DD.json`
 
 ```json
@@ -82,6 +112,9 @@ Die Website wird ausschliesslich aus `data/weeks/*.json` (DE) und `data/weeks/en
   ],
   "trend": "Ein Satz zum Muster der Woche.",
   "quelle": "Claude",
+  "updates": [
+    {"datum": "2026-10-25", "tool": "Toolname", "text": "Optional, nur nach einem Update-Lauf.", "quelle": "Anbieter. (2026, 25. Oktober). Titel. https://..."}
+  ],
   "tools": [
     {
       "kategorie": "Text",
@@ -117,6 +150,7 @@ Nur die Textfelder, Struktur (Kategorie, Bewertung, URL, Quellen) kommt aus der 
   "zusammenfassung": "3 to 5 sentences ...",
   "highlights": ["Toolname (8.6/10): ...", "Rule of thumb: ..."],
   "trend": "...",
+  "updates": [{"text": "Optional, gleich viele Einträge wie in der DE-Datei."}],
   "tools": [
     {
       "name": "Toolname (identisch zur DE-Datei)",

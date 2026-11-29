@@ -75,3 +75,18 @@ Gelesen wurden Seiten, die über Websuche gefunden wurden. Mehrere Verzeichnisse
 - Exa: DPA-Text und SOC-2-Bericht nicht gelesen. Die Websets-FAQ beschreibt noch den Stand vor V2.
 - Claude Ship: trust.anthropic.com und DPA-Seite nicht abrufbar.
 - MacWhisper: Speicherort der Stimmprofile nur über 9to5Mac belegt.
+
+## Nachprüfung vom 29. November 2026 (Update-Lauf)
+
+Geprüft wurden alle sechs Tools auf Änderungen seit der Erstellung am 28. November 2026.
+
+| Tool | Geprüft | Befund |
+|---|---|---|
+| Gemini 4 Neon | Google-Blog (Stand 23.11.), Hello Growth (Stand 27.11.), NPowerUser (29.11.), Google AI Developers Forum | Keine Änderung an Preis, Verfügbarkeit oder Limits. NPowerUser berichtet am 29.11. über Kontosperren bei Entwickler:innen, nennt aber weder einen Fall mit Neon-Bezug noch eine benannte Quelle bei Google. Im Forum ist ein einzelner Fall dokumentiert (Projektsperre vom 18.11., ohne Neon-Bezug). Unter der Schwelle, kein Update. |
+| Canva MCP | AlternativeTo (25.11.), dev.to (25.11., Stand 28.11.); Canva Newsroom nicht abrufbar | Keine Änderung gefunden. |
+| Carry | Chrome Web Store, carry.md, Blog | Version 2.1.4 vom 25.11. unverändert, Aktionspreis USD 59 bis 1.12. unverändert. |
+| Exa Websets V2 | Releasebot (Stand 25.11.), exa.ai/websets, Exa-Blog | Letzter Eintrag vom 23.11. (Exa Flights), keine Änderung an Websets. |
+| Claude Ship | Produktseite, InfoQ (28.11.) | InfoQ beschreibt den bekannten Launch, keine Änderung. |
+| MacWhisper 16.0 | macwhisper.com, 9to5Mac (27.11.) | Keine Version nach 16.0.1 gefunden, Preis und Rabatt unverändert. |
+
+Ergebnis: kein Update, keine Update-Story.

@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
-"""Erzeugt drei Instagram-Stories (1080 x 1920, PNG) aus einer Wochendatei.
+"""Erzeugt Instagram-Stories (1080 x 1920, PNG) aus einer Wochendatei.
 
 Aufruf: python3 pipeline/make_stories.py data/weeks/YYYY-MM-DD.json [Ausgabeordner]
+        python3 pipeline/make_stories.py --update data/weeks/YYYY-MM-DD.json [Ausgabeordner]
 Standard-Ausgabe: /home/claude/stories/YYYY-MM-DD/ (ausserhalb des Repos, wird nicht committet).
 
 Story 1: Titel mit KW, Zeitraum und Trend der Woche.
 Story 2: Übersicht der sechs Tools mit Kategorie und Bewertung.
 Story 3: Praxisregel der Woche und Link auf tools.fragroger.ai.
+Mit --update: eine einzelne Update-Story aus dem letzten Eintrag im Feld "updates" der Wochendatei
+(Tool, Datum, was sich geändert hat, Link). Die drei Wochen-Stories werden dabei nicht neu erzeugt.
 Texte oben und unten halten 250 px Abstand (Instagram-Bedienelemente).
 """
 import html
@@ -67,6 +70,9 @@ T = {
         "more": "Pricing, Datenschutz und Einschätzung zu jedem Tool:",
         "sticker": "Platz für den Link-Sticker",
         "swipe": "Weiter tippen",
+        "update": "Update",
+        "update_kw": "KW {kw} · aktualisiert am {datum}",
+        "update_more": "Die aktualisierte Analyse:",
         "dec": ",",
     },
 }
@@ -145,12 +151,47 @@ def story_rule(w, t):
 </div>""")
 
 
-def main(path, out=None):
+MONTHS = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober",
+          "November", "Dezember"]
+
+
+def date_de(iso):
+    y, m, d = (int(x) for x in iso.split("-"))
+    return f"{d}. {MONTHS[m - 1]} {y}"
+
+
+def story_update(w, t, u):
+    text = u.get("text", "")
+    size = fit(text, 44, 52, 60, 150, 230)
+    tool = u.get("tool") or ""
+    tsize = 96 if len(tool) <= 14 else 78 if len(tool) <= 20 else 62
+    return page(f"""
+<div class='safe'>
+  {brand(t)}
+  <div style='margin-top:90px' class='kicker'>{esc(t['update_kw'].format(kw=w['kw'], datum=date_de(u['datum'])))}</div>
+  <div class='big' style='font-size:118px;margin-top:28px'>{t['update']}<span class='pink'>.</span></div>
+  <div class='big pink' style='font-size:{tsize}px;margin-top:18px;line-height:1.02'>{esc(tool)}</div>
+  <div style='margin-top:60px' class='bar'></div>
+  <div style='margin-top:30px;font-size:{size}px;line-height:1.22;font-weight:800;color:#fff;letter-spacing:-0.015em'>{esc(text)}</div>
+  <div style='margin-top:60px;font-size:36px;line-height:1.3;font-weight:600' class='muted'>{t['update_more']}</div>
+  <div><span class='cta'>tools.fragroger.ai</span></div>
+  <div class='sticker'>{t['sticker']}</div>
+</div>""")
+
+
+def main(path, out=None, update=False):
     w = json.load(open(path, encoding="utf-8"))
     t = T["de"]
     out = out or os.path.join("/home/claude/stories", w["datum"])
     os.makedirs(out, exist_ok=True)
-    pages = [("1_titel", story_title(w, t)), ("2_tools", story_overview(w, t)), ("3_praxisregel", story_rule(w, t))]
+    if update:
+        ups = w.get("updates") or []
+        if not ups:
+            sys.exit("Kein Eintrag im Feld 'updates': keine Update-Story.")
+        n = len(ups)
+        pages = [(f"update-{n}", story_update(w, t, ups[-1]))]
+    else:
+        pages = [("1_titel", story_title(w, t)), ("2_tools", story_overview(w, t)), ("3_praxisregel", story_rule(w, t))]
     files = []
     with sync_playwright() as p:
         b = p.chromium.launch()
@@ -166,6 +207,9 @@ def main(path, out=None):
             pg.screenshot(path=f, full_page=False)
             files.append(f)
         b.close()
+    if update:
+        print(files[0])
+        return
     z = os.path.join(out, f"fragroger-tools-kw{w['kw']:02d}-{w['datum']}_stories.zip")
     with zipfile.ZipFile(z, "w", zipfile.ZIP_DEFLATED) as zf:
         for f in files:
@@ -175,6 +219,7 @@ def main(path, out=None):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) not in (2, 3):
+    args = [a for a in sys.argv[1:] if a != "--update"]
+    if len(args) not in (1, 2):
         sys.exit(__doc__)
-    main(*sys.argv[1:])
+    main(*args, update="--update" in sys.argv[1:])
