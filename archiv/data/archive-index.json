@@ -1,6 +1,52 @@
 {
   "analysen": [
     {
+      "kw": 49,
+      "jahr": 2026,
+      "datum": "2026-12-06",
+      "url": "archiv/2026/kw49-2026-12-06.html",
+      "tools": [
+        {
+          "name": "AWS Quick Docs",
+          "kategorie": "Text",
+          "bewertung": 7.2,
+          "kurzbeschreibung": "Dokumenteneditor in AWS Quick, in dem Menschen und KI-Agenten gleichzeitig am selben Dokument arbeiten, für Unternehmen, die Berichte und Unterlagen aus Geschäftsdaten erstellen."
+        },
+        {
+          "name": "Krea Bots",
+          "kategorie": "Design",
+          "bewertung": 7.0,
+          "kurzbeschreibung": "Dauerhafte KI-Teammitglieder in Krea, die aus einem Briefing Bilder, Videos, Motion Graphics, Ton und 3D erzeugen, für Marketing- und Kreativteams."
+        },
+        {
+          "name": "Chronos-3",
+          "kategorie": "Data / Wissen",
+          "bewertung": 7.4,
+          "kurzbeschreibung": "Offene Prognosemodelle für Zeitreihen von Amazon, die neben historischen Zahlen auch Textkontext berücksichtigen, für Datenteams in Planung, Controlling und Betrieb."
+        },
+        {
+          "name": "DR Tulu 2",
+          "kategorie": "Recherche",
+          "bewertung": 6.8,
+          "kurzbeschreibung": "Offener Recherche-Agent mit 4 Milliarden Parametern, der im Web sucht, Seiten liest und daraus Antworten mit Belegen erstellt, für Organisationen mit eigener KI-Infrastruktur."
+        },
+        {
+          "name": "ChatGPT Dots",
+          "kategorie": "Agents",
+          "bewertung": 7.9,
+          "kurzbeschreibung": "Dauerhaft arbeitende KI-Agenten in ChatGPT mit eigenem Cloud-Rechner, die Aufgaben über mehrere Tage verfolgen und App-Verbindungen nutzen, für Wissensarbeitende und Teams."
+        },
+        {
+          "name": "Notion Notetaker",
+          "kategorie": "Transkription",
+          "bewertung": 8.2,
+          "kurzbeschreibung": "Transkription und Zusammenfassung von Besprechungen direkt in Notion, mit Aufgaben, Projektplänen und Folge-E-Mails aus den Notizen, für Teams, die ihre Arbeit bereits in Notion organisieren."
+        }
+      ],
+      "highlights": "Notion Notetaker (8,2/10): Besprechungen werden ohne Bot direkt am Gerät aufgenommen, Audio bleibt standardmässig nicht gespeichert, und Enterprise-Kund:innen können Daten in Frankfurt halten.",
+      "trend": "Agenten erhalten dauerhafte Rollen und Gedächtnis, und die Voreinstellungen bestimmen, wie weit sie reichen."
+    },
+    {
       "kw": 48,
       "jahr": 2026,
       "datum": "2026-11-29",
