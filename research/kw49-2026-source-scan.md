@@ -98,3 +98,18 @@ Geprüft wurden alle sechs Tools auf Änderungen seit der Nachprüfung um 08:17 
 | Notion Notetaker | Websuche, Release Notes 2026-12-01, PricingSaaS-Diff vom 2.12. | Diff zeigt nur die bekannte Umbenennung, kein Preiswechsel. Keine Änderung. |
 
 Ergebnis: kein Update.
+
+## Nachprüfung vom 6. Dezember 2026, 18:17 Uhr (Update-Lauf)
+
+Geprüft wurden alle sechs Tools auf Änderungen seit der Nachprüfung um 12:17 Uhr per Websuche.
+
+| Tool | Geprüft | Befund |
+|---|---|---|
+| AWS Quick Docs | Websuche, Neoteo (1.12.), TechRepublic | Preview-Termine und Regionen wie bekannt. Keine Änderung. |
+| Krea Bots | Websuche, Krea-Dokumentation | Keine Änderung gefunden. |
+| Chronos-3 | Websuche, Hugging Face, Amazon Science | Keine Änderung gefunden. |
+| DR Tulu 2 | Websuche (redaktionelle Berichte zum Release) | Nur Berichte zum bekannten Release. Keine Änderung. |
+| ChatGPT Dots | Websuche, TechCrunch (2.12.), Securities.io (2.12.) | Enterprise-Abrechnung ab 14. Januar 2027 steht bereits in der Ausgabe. Keine Änderung. |
+| Notion Notetaker | Websuche, Release Notes 2026-12-01 | Keine Änderung gefunden. |
+
+Ergebnis: kein Update.
