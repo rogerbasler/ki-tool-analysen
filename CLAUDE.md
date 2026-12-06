@@ -52,7 +52,7 @@ Die Website wird ausschliesslich aus `data/weeks/*.json` (DE) und `data/weeks/en
 
 7b. **Instagram-Stories**: `python3 pipeline/make_stories.py data/weeks/$DATUM.json` erzeugt drei Stories (1080 x 1920 PNG plus ZIP)
    unter `/home/claude/stories/$DATUM/` (ausserhalb des Repos, nicht committen): Titel mit Trend, Übersicht der sechs Tools mit Bewertung,
-   Praxisregel mit Link. Jede PNG ansehen; meldet das Skript eine Warnung zum sicheren Bereich, Texte kürzen und neu erzeugen.
+   Praxisregel mit Link (ohne Platzhalter-Feld für den Link-Sticker; Roger am 6.12.2026: nie mehr einbauen). Jede PNG ansehen; meldet das Skript eine Warnung zum sicheren Bereich, Texte kürzen und neu erzeugen.
    Die Stories gehen an Roger (Chat, E-Mail an ihn selbst) und werden über die Meta Business Suite auf dem Instagram-Konto @fragroger
    gepostet (von Roger am 28.11.2026 freigegeben; nie auf einem anderen Konto). Auf Story 3 den Link https://tools.fragroger.ai als
    Link-Sticker setzen, wenn der Dialog das anbietet. Nach erfolgreichem Posten aller drei Stories `data/instagram/$DATUM.posted`
@@ -92,7 +92,7 @@ Von Roger am 29.11.2026 als dauerhafte Regel freigegeben. Gilt für jeden Lauf a
    - Befund im Rechercheprotokoll der Woche unter "Nachprüfung" festhalten, auch wenn kein Update daraus wird.
 5. **Update-Story**: `python3 pipeline/make_stories.py --update data/weeks/$DATUM.json` erzeugt eine einzelne Story
    (`..._update-N.png`, N = Nummer des Eintrags in `updates`). Ansehen und prüfen wie die Wochen-Stories. Über die Meta Business Suite
-   ausschliesslich auf @fragroger posten, Link-Sticker https://tools.fragroger.ai auf dem gestrichelten Feld, wenn der Dialog das anbietet.
+   ausschliesslich auf @fragroger posten, Link-Sticker https://tools.fragroger.ai, wenn der Dialog das anbietet.
    Die drei Wochen-Stories werden bei einem Update nie erneut gepostet. Nach sichtbarer Bestätigung
    `data/instagram/$DATUM.update-N.posted` anlegen, committen ("Instagram update story posted: KW $KW, Update N") und pushen.
    Existiert diese Datei, ist die Update-Story gepostet: nie doppelt. Fehlt sie zu einem vorhandenen Eintrag, holt der nächste Lauf nur das Posten nach.

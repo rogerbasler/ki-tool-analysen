@@ -55,8 +55,6 @@ body {
 .score.top { background: #ff1490; color: #000; }
 .cta { margin-top: 48px; display: inline-block; background: #ff1490; color: #000; font-weight: 900;
   font-size: 46px; padding: 26px 40px; border-radius: 999px; letter-spacing: -0.01em; }
-.sticker { margin-top: 40px; border: 4px dashed rgba(255,255,255,0.35); border-radius: 28px; height: 200px;
-  display: flex; align-items: center; justify-content: center; font-size: 28px; color: #9aa7bd; font-weight: 700; }
 """
 
 T = {
@@ -68,7 +66,6 @@ T = {
         "overview": "Die sechs Tools der Woche",
         "rule": "Praxisregel",
         "more": "Pricing, Datenschutz und Einschätzung zu jedem Tool:",
-        "sticker": "Platz für den Link-Sticker",
         "swipe": "Weiter tippen",
         "update": "Update",
         "update_kw": "KW {kw} · aktualisiert am {datum}",
@@ -147,7 +144,6 @@ def story_rule(w, t):
   <div style='margin-top:24px;font-size:{size}px;line-height:1.2;font-weight:800;color:#fff;letter-spacing:-0.015em'>{esc(rule)}</div>
   <div style='margin-top:80px;font-size:36px;line-height:1.3;font-weight:600' class='muted'>{t['more']}</div>
   <div><span class='cta'>tools.fragroger.ai</span></div>
-  <div class='sticker'>{t['sticker']}</div>
 </div>""")
 
 
@@ -175,7 +171,6 @@ def story_update(w, t, u):
   <div style='margin-top:30px;font-size:{size}px;line-height:1.22;font-weight:800;color:#fff;letter-spacing:-0.015em'>{esc(text)}</div>
   <div style='margin-top:60px;font-size:36px;line-height:1.3;font-weight:600' class='muted'>{t['update_more']}</div>
   <div><span class='cta'>tools.fragroger.ai</span></div>
-  <div class='sticker'>{t['sticker']}</div>
 </div>""")
 
 
