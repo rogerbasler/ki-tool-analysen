@@ -83,3 +83,18 @@ Geprüft wurden alle sechs Tools auf Änderungen seit der Erstellung der Ausgabe
 | Notion Notetaker | Websuche, Notion Release Notes 2026-12-01 | Keine Änderung gefunden. |
 
 Ergebnis: kein Update.
+
+## Nachprüfung vom 6. Dezember 2026, 12:17 Uhr (Update-Lauf)
+
+Geprüft wurden alle sechs Tools auf Änderungen seit der Nachprüfung um 08:17 Uhr per Websuche.
+
+| Tool | Geprüft | Befund |
+|---|---|---|
+| AWS Quick Docs | Websuche, AWS-Preisseite, beri.net (30.11.) | Preise und Agentenstunden wie in der Ausgabe. Keine Änderung. |
+| Krea Bots | Websuche, Krea-Dokumentation | Nur Berichte zum bekannten Launch. Keine Änderung. |
+| Chronos-3 | Websuche, Hugging Face, Amazon Science | Keine Änderung gefunden. |
+| DR Tulu 2 | Websuche (redaktionelle Berichte zum Release) | Nur Berichte zum bekannten Release. Keine Änderung. |
+| ChatGPT Dots | Websuche (OpenAI, TechCrunch 2.12.) | Nur Berichte zum bekannten Rollout. Keine Änderung. |
+| Notion Notetaker | Websuche, Release Notes 2026-12-01, PricingSaaS-Diff vom 2.12. | Diff zeigt nur die bekannte Umbenennung, kein Preiswechsel. Keine Änderung. |
+
+Ergebnis: kein Update.
