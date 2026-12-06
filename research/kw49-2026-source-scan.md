@@ -68,3 +68,18 @@ Gelesen wurden Seiten, die über Websuche gefunden wurden. Mehrere Verzeichnisse
 - DR Tulu 2: Keine gehostete Demo, Benchmarks nur vom Anbieter.
 - ChatGPT Dots: Help-Center-Artikel zu Dots nicht abrufbar; Nutzungslimits für Plus nicht veröffentlicht.
 - Notion Notetaker: Ob Transkripte unter die Datenresidenz fallen, nicht ausdrücklich dokumentiert; Verarbeitungsregionen der Subprozessoren nicht genannt.
+
+## Nachprüfung vom 6. Dezember 2026, 08:17 Uhr (Update-Lauf)
+
+Geprüft wurden alle sechs Tools auf Änderungen seit der Erstellung der Ausgabe (Commit "Weekly update" am 6. Dezember 2026, 08:06 Uhr) per Websuche.
+
+| Tool | Geprüft | Befund |
+|---|---|---|
+| AWS Quick Docs | Websuche (TechRepublic, Classmethod, Reworked, AWS-Blog) | Nur Berichte zum bekannten Launch vom 30.11. Keine Änderung. |
+| Krea Bots | Websuche, Krea-Dokumentation | Keine Änderung gefunden. |
+| Chronos-3 | Websuche, Hugging Face, Amazon Science | Keine Änderung gefunden. |
+| DR Tulu 2 | Websuche (redaktionelle Berichte zum Release) | Nur Berichte zum bekannten Release. Keine Änderung. |
+| ChatGPT Dots | Websuche (OpenAI, PCWorld, TechCrunch, IT Brief UK) | Nur Berichte zum bekannten Rollout. Keine Änderung. |
+| Notion Notetaker | Websuche, Notion Release Notes 2026-12-01 | Keine Änderung gefunden. |
+
+Ergebnis: kein Update.
