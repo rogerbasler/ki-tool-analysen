@@ -66,3 +66,18 @@ Gelesen wurden Seiten, die über Websuche gefunden wurden. Die Tiefenanalyse der
 - Claude Duet: Zwei offizielle Seiten (Waitlist-Ankündigung, Hilfeartikel) nicht direkt gelesen; Team-Voreinstellung 17.12. aus Data Studios.
 - Canva Cora: Subprozessorliste und offizielle Preisseite nicht abrufbar.
 - Databricks: Status (GA/Preview) und Paketpreis nicht dokumentiert.
+
+## Nachprüfung vom 13. Dezember 2026, 08:17 Uhr (Update-Lauf)
+
+Geprüft wurden alle sechs Tools auf Änderungen seit der Erstellung der Ausgabe (Commit "Weekly update" am 13. Dezember 2026, 04:32 Uhr) per Websuche.
+
+| Tool | Geprüft | Befund |
+|---|---|---|
+| GPT-6.3 Astra | Websuche (OpenAI, OpenAI-Entwicklerdoku, VentureBeat, 9to5Mac, The New Stack) | Nur Berichte zum bekannten Launch vom 11.12. Keine Änderung. |
+| Canva Cora | Websuche (Digital Trends, Techloy, Diginomica) | Nur Berichte zum bekannten Launch vom 8.12. Keine Änderung. |
+| Databricks Genie for Financial Services | Websuche (Databricks-Blog, SiliconANGLE, IT Brief) | Nur Berichte zum bekannten Launch vom 10.12. Keine Änderung. |
+| Google Search Live mit visuellen Antworten | Websuche (Google-Blog, Android Authority, SE Roundtable) | Nur Berichte zum bekannten Rollout. Keine Änderung. |
+| Claude Duet | Websuche (9to5Mac, Anthropic) | Verfügbarkeit unverändert, EWR, Grossbritannien und Schweiz weiterhin ausgenommen. Keine Änderung. |
+| ElevenAI | Websuche (TechCrunch, Digital Trends, Let's Data Science) | Nur Berichte zur bekannten Early-Access-Beta. Keine Änderung. |
+
+Ergebnis: kein Update.
