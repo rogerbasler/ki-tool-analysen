@@ -96,3 +96,18 @@ Geprüft wurden alle sechs Tools auf Änderungen seit der Nachprüfung um 08:17 
 | ElevenAI | Websuche (TechCrunch, Digital Trends, Let's Data Science) | Nur Berichte zur bekannten Early-Access-Beta. Keine Änderung. |
 
 Ergebnis: kein Update.
+
+## Nachprüfung vom 13. Dezember 2026, 18:17 Uhr (Update-Lauf)
+
+Geprüft wurden alle sechs Tools auf Änderungen seit der Nachprüfung um 12:17 Uhr per Websuche.
+
+| Tool | Geprüft | Befund |
+|---|---|---|
+| GPT-6.3 Astra | Websuche (OpenAI, OpenAI-Entwicklerdoku, SD Times, Android Headlines, DataCamp) | Nur Berichte zum bekannten Launch vom 11.12. Keine Änderung. |
+| Canva Cora | Websuche (Canva, Canva-Hilfe, Slashdot) | Nur Produkt- und Hilfeseiten zum bekannten Launch vom 8.12. Keine Änderung. |
+| Databricks Genie for Financial Services | Websuche (Databricks-Blog, SiliconANGLE, IT Brief, CXOToday) | Nur Berichte zum bekannten Launch vom 10.12. Keine Änderung. |
+| Google Search Live mit visuellen Antworten | Websuche (Google-Blog, Android Authority, Chrome Unboxed, Technobezz) | Nur Berichte zum bekannten Rollout. Keine Änderung. |
+| Claude Duet | Websuche (TechRadar, Digital Trends, 9to5Mac, Unite.AI) | Nur Berichte zur bekannten allgemeinen Verfügbarkeit; EWR, Grossbritannien und Schweiz weiterhin ausgenommen. Keine Änderung. |
+| ElevenAI | Websuche (TechCrunch, Digital Trends, tbreak, Let's Data Science) | Nur Berichte zur bekannten Early-Access-Beta. Keine Änderung. |
+
+Ergebnis: kein Update.
