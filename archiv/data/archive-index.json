@@ -1,6 +1,52 @@
 {
   "analysen": [
     {
+      "kw": 50,
+      "jahr": 2026,
+      "datum": "2026-12-13",
+      "url": "archiv/2026/kw50-2026-12-13.html",
+      "tools": [
+        {
+          "name": "GPT-6.3 Astra",
+          "kategorie": "Text",
+          "bewertung": 8.3,
+          "kurzbeschreibung": "Sprachmodell für Schreiben, Analyse, Programmierung und Gestaltung, das neu auch Audio- und Videodateien direkt auswertet, für Teams mit ChatGPT Business, Enterprise oder API-Zugang."
+        },
+        {
+          "name": "Canva Cora",
+          "kategorie": "Design",
+          "bewertung": 8.0,
+          "kurzbeschreibung": "KI-Assistent in Canva, der aus einer Unterhaltung ganze Projekte wie Präsentationen, Flyer, Websites, Videos und Kampagnen als bearbeitbare Designs erstellt, für KMU, Marketing- und Kommunikationsteams."
+        },
+        {
+          "name": "Databricks Genie for Financial Services",
+          "kategorie": "Data / Wissen",
+          "bewertung": 7.4,
+          "kurzbeschreibung": "Vorgefertigte, nur lesende Analyse-Agenten für Kreditrisiko, Treasury, KYC und Geldwäscherei, Underwriting und Investment Research, die auf den eigenen Daten in Databricks arbeiten, für Banken, Versicherungen und Vermögensverwalter."
+        },
+        {
+          "name": "Google Search Live mit visuellen Antworten",
+          "kategorie": "Recherche",
+          "bewertung": 6.6,
+          "kurzbeschreibung": "Sprachgesteuerte Suche in der Google-App für Android und iOS, die gesprochene Antworten neu mit Bildschirmkarten und Quellenlinks ergänzt und optional sieht, was die Kamera zeigt, für Recherche unterwegs und vor Ort."
+        },
+        {
+          "name": "Claude Duet",
+          "kategorie": "Agents",
+          "bewertung": 6.9,
+          "kurzbeschreibung": "Proaktiver Arbeitsagent, der verbundene Postfächer, Kalender und Dokumente regelmässig prüft, Morgenbriefings schreibt und Aufgaben auf einem eigenen Cloud-Rechner erledigt, für Wissensarbeitende mit Claude-Bezahlplan."
+        },
+        {
+          "name": "ElevenAI",
+          "kategorie": "Transkription",
+          "bewertung": 7.6,
+          "kurzbeschreibung": "Mac-App, die Online- und Vor-Ort-Besprechungen ohne Bot transkribiert und zusammenfasst und in jedem Textfeld Diktat ermöglicht, für Teams mit vielen Meetings und hohem Schreibaufwand."
+        }
+      ],
+      "highlights": "GPT-6.3 Astra (8,3/10): Das neue Flaggschiffmodell versteht Audio und Video direkt, läuft in der API 25 Prozent schneller zum gleichen Preis und lässt sich mit Datenverarbeitung in Europa einschliesslich der Schweiz nutzen.",
+      "trend": "Neue KI-Werkzeuge erscheinen global, aber Land, Plattform und Vertragsstufe entscheiden, wer sie tatsächlich einsetzen darf."
+    },
+    {
       "kw": 49,
       "jahr": 2026,
       "datum": "2026-12-06",
