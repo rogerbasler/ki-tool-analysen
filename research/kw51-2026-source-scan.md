@@ -61,4 +61,17 @@ Gelesen wurden Seiten, die über Websuche gefunden wurden. Die Tiefenanalyse der
 
 ## Nachprüfung
 
-(noch keine)
+## Nachprüfung vom 20. Dezember 2026, 08:17 Uhr (Update-Lauf)
+
+Geprüft wurden alle sechs Tools auf Änderungen seit der Erstellung der Ausgabe (Commit "Weekly update" am 20. Dezember 2026, 04:37 Uhr) per Websuche und Anbieterseiten.
+
+| Tool | Geprüft | Befund |
+|---|---|---|
+| Gemini 4 Helium | Websuche (Gemini-Release-Notes, Google-Blog, 9to5Google, SiliconANGLE, Thurrott) | Nur Berichte zum bekannten Launch. Keine Änderung. |
+| Lyria 4 | Websuche (Google-Blog, 9to5Google, DJ Mag, Digital Trends) | Nur Berichte zum bekannten Launch vom 15.12. Keine Änderung. |
+| Box Plugin for Claude | Websuche (SiliconANGLE, Finviz, Box-Blog, Claude Marketplace) | Nur Berichte zur bekannten Ankündigung vom 17.12. Keine Änderung. |
+| Hydra 1 Flash | Websuche (Vals AI, AlphaSignal, aiwiki, Magica) | Nur Berichte und Benchmarks zum bekannten Release vom 16.12. Keine Änderung. |
+| ChatGPT Skydive | Websuche (OpenAI, itdaily, Korben, findskill) | Verfügbarkeit in der EU und Schweiz weiterhin nur mit Business-Plänen. Keine Änderung. |
+| Claude Quick Write | Claude-Changelog, Websuche (TechCrunch, 9to5Mac) | Weiterhin Beta, letzte Einträge vom 17.12. Keine Änderung. |
+
+Ergebnis: kein Update.
