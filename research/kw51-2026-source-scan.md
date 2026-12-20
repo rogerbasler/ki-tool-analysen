@@ -88,3 +88,16 @@ Ergebnis: kein Update.
 | Claude Quick Write | Claude-Changelog, Websuche (Digital Trends, 9to5Mac, WinBuzzer) | Weiterhin Beta, keine neuen Einträge. Keine Änderung. |
 
 Ergebnis: Update 1 zu ChatGPT Skydive.
+
+## Nachprüfung vom 20. Dezember 2026, 18:17 Uhr (Update-Lauf)
+
+| Tool | Geprüft | Befund |
+|---|---|---|
+| Gemini 4 Helium | Websuche (9to5Google, The New Stack, TestingCatalog, Let's Data Science) | Nur Berichte zum bekannten Launch. Keine Änderung. |
+| Lyria 4 | Websuche (Google-Blog, SiliconANGLE, Music Business Worldwide, Fonearena) | Nur Berichte zum bekannten Launch. Keine Änderung. |
+| Box Plugin for Claude | Websuche (SiliconANGLE, Techzine, Martech360, Claude Marketplace) | Nur Berichte zur bekannten Ankündigung. Keine Änderung. |
+| Hydra 1 Flash | Websuche (Vals AI, Android Headlines, LLM Reference) | Nur Berichte zum bekannten Release. Keine Änderung. |
+| ChatGPT Skydive | Websuche (OpenAI, Zapier, NeuralTrust) | Keine Änderung seit Update 1. |
+| Claude Quick Write | Claude-Changelog, Websuche (Digital Trends, 9to5Mac) | Weiterhin Beta, keine neuen Einträge. Keine Änderung. |
+
+Ergebnis: kein Update.
