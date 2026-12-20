@@ -1,6 +1,52 @@
 {
   "analysen": [
     {
+      "kw": 51,
+      "jahr": 2026,
+      "datum": "2026-12-20",
+      "url": "archiv/2026/kw51-2026-12-20.html",
+      "tools": [
+        {
+          "name": "Gemini 4 Helium",
+          "kategorie": "Text",
+          "bewertung": 7.8,
+          "kurzbeschreibung": "Schnelles Sprachmodell für grosse Mengen an Aufgaben, parallele Teilaufgaben von Agenten und Programmierarbeit, für Unternehmen in Workspace und für Entwickler:innen über die API."
+        },
+        {
+          "name": "Lyria 4",
+          "kategorie": "Design",
+          "bewertung": 6.7,
+          "kurzbeschreibung": "KI-Modell, das Musikstücke bis fünf Minuten erzeugt und einzelne Abschnitte oder Instrumente gezielt überarbeitet, für Marketing, Videoproduktion und Podcasts."
+        },
+        {
+          "name": "Box Plugin for Claude",
+          "kategorie": "Data / Wissen",
+          "bewertung": 7.5,
+          "kurzbeschreibung": "Verbindung zwischen der Dateiablage Box und Claude, mit der Agenten Dokumente finden, bearbeiten und die Ergebnisse unter den bestehenden Berechtigungen wieder in Box ablegen, für Unternehmen mit grossen Dokumentbeständen."
+        },
+        {
+          "name": "Hydra 1 Flash",
+          "kategorie": "Recherche",
+          "bewertung": 7.0,
+          "kurzbeschreibung": "Offenes Recherchemodell, bei dem mehrere Agenten eine Aufgabe aufteilen, sich vor irreführenden Quellen warnen und belegte Ergebnisse liefern, für Rechts-, Markt- und Finanzrecherche."
+        },
+        {
+          "name": "ChatGPT Skydive",
+          "kategorie": "Agents",
+          "bewertung": 7.3,
+          "kurzbeschreibung": "Funktion der ChatGPT-Desktop-App, die den Computer in Echtzeit per Sprache oder Text bedient, für Fachleute mit wiederkehrender Arbeit zwischen Anwendungen ohne Schnittstellen."
+        },
+        {
+          "name": "Claude Quick Write",
+          "kategorie": "Transkription",
+          "bewertung": 7.4,
+          "kurzbeschreibung": "Diktat- und Schreibfunktion, die per Tastenkürzel in fast jeder Anwendung Text eintippt oder Antworten entwirft, für Wissensarbeitende mit viel Schreibarbeit auf Mac, Windows und Linux."
+        }
+      ],
+      "highlights": "Gemini 4 Helium (7,8/10): Das neue schnelle Modell von Google braucht für gleiche Ergebnisse deutlich weniger Ausgabe-Tokens und ist in der Gemini-App, in Workspace und über Vertex AI mit Auftragsverarbeitungsvertrag verfügbar.",
+      "trend": "KI arbeitet direkt in Anwendungen, Dateien und auf dem Bildschirm, und die Rechtevergabe entscheidet über Nutzen und Risiko."
+    },
+    {
       "kw": 50,
       "jahr": 2026,
       "datum": "2026-12-13",
