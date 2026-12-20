@@ -14,6 +14,8 @@ This week AI leaves the chat window and works where people work: in the email cl
 
 **Trend:** AI works directly in applications, files and on the screen, and the assignment of rights decides its value and risk.
 
+**Update of 20 December 2026, ChatGPT Skydive:** Until 2 January 2027, OpenAI gives Business standard seats up to one hour of Skydive a week, including in Switzerland and the EU. A pilot is therefore possible without a Premium seat; afterwards access ends without an upgrade.
+
 | Category | Tool | Relevance |
 |---|---|---:|
 | Text | Gemini 4 Helium | 7.8/10 |
@@ -238,7 +240,7 @@ Hydra 1 Flash is aimed at law firms, consultancies and research teams with their
 **Category:** Agents  
 **Relevance rating:** 7.3/10  
 **Website:** https://openai.com/index/meet-skydive/  
-**Signal this week:** OpenAI introduced Skydive for the ChatGPT desktop app on the Mac on 14 December 2026; since 18 December it has also been available on Windows. In Switzerland and the EU it is only available with Business Premium seats.
+**Signal this week:** OpenAI introduced Skydive for the ChatGPT desktop app on the Mac on 14 December 2026; since 18 December it has also been available on Windows. In Switzerland and the EU it is normally only available with Business Premium seats; until 2 January 2027, Business standard seats also receive up to one hour a week as a promotion.
 
 ### Short description
 
@@ -257,7 +259,7 @@ Safety checks monitor actions in real time and can block them. Before sensitive 
 
 ### Pricing
 
-ChatGPT Business with a Premium seat: USD 125 per person a month or USD 100 with annual billing, around five hours of Skydive a week. Standard seats (USD 25 or 20) do not include Skydive. Pro plans (Pro 100, 200, 500) with 5, 10 or 25 hours a week, but not available in Switzerland, the EEA or the UK; the exact Pro prices could not be retrieved. Additional usage via credits. Free tier: no, Plus does not get Skydive either. CHF prices not documented.
+ChatGPT Business with a Premium seat: USD 125 per person a month or USD 100 with annual billing, around five hours of Skydive a week. Standard seats (USD 25 or 20) do not normally include Skydive; until 2 January 2027, 10 am Pacific Time, they receive up to one hour a week as a promotion, including in Switzerland and the EU. Pro plans (Pro 100, 200, 500) with 5, 10 or 25 hours a week, but not available in Switzerland, the EEA or the UK; the exact Pro prices could not be retrieved. Additional usage via credits. Free tier: no, Plus does not get Skydive either. CHF prices not documented.
 
 ### Data protection
 
@@ -279,7 +281,7 @@ Screen and audio: Images, video and sound from Skydive are never stored, as stat
 
 ### Practical assessment
 
-Skydive pays off where people regularly move data between systems without an interface and an integration would be too expensive. Use in Switzerland requires Business Premium seats, which makes the test a budget decision rather than an experiment. A sensible pilot involves two or three people on one computer with test data, clearly defined applications and a rule that sending, deleting and paying are always triggered by a person. Client data only after the data protection impact assessment.
+Skydive pays off where people regularly move data between systems without an interface and an integration would be too expensive. Ongoing use in Switzerland requires Business Premium seats, which makes it a budget decision. Until 2 January 2027, the free weekly hour on standard seats allows a first test at no extra cost. A sensible pilot involves two or three people on one computer with test data, clearly defined applications and a rule that sending, deleting and paying are always triggered by a person. Client data only after the data protection impact assessment.
 
 **Relevance rating:** 7.3/10
 
@@ -369,6 +371,7 @@ Quick Write is interesting for freelancers and individuals who write a lot and a
 - OpenAI. (2026, 14. Dezember). Meet Skydive. https://openai.com/index/meet-skydive/
 - OpenAI. (2026, 24. August). EU privacy policy. https://openai.com/policies/eu-privacy-policy/
 - OpenAI. (o. D.). Business data privacy, security, and compliance. https://openai.com/business-data/
+- OpenAI. (o. D.). Skydive holiday promo. https://help.openai.com/en/articles/20001753-skydive-holiday-promo
 - OpenAI. (o. D.). Skydive. https://learn.chatgpt.com/docs/features/skydive
 - OpenAI. (o. D.). Using Skydive on Mac and Windows. https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac
 - OpenAI. (o. D.). Where your ChatGPT Business content is stored. https://help.openai.com/en/articles/20001418-where-your-chatgpt-business-content-is-stored

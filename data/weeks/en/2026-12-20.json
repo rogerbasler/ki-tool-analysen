@@ -9,7 +9,11 @@
     "Rule of thumb: Before an AI tool may use the screen, keyboard or document store, write down which applications are approved, which data becomes visible in the process and under which contract it is processed."
   ],
   "trend": "AI works directly in applications, files and on the screen, and the assignment of rights decides its value and risk.",
-  "updates": null,
+  "updates": [
+    {
+      "text": "Until 2 January 2027, OpenAI gives Business standard seats up to one hour of Skydive a week, including in Switzerland and the EU. A pilot is therefore possible without a Premium seat; afterwards access ends without an upgrade."
+    }
+  ],
   "tools": [
     {
       "name": "Gemini 4 Helium",
@@ -121,7 +125,7 @@
     },
     {
       "name": "ChatGPT Skydive",
-      "signal": "OpenAI introduced Skydive for the ChatGPT desktop app on the Mac on 14 December 2026; since 18 December it has also been available on Windows. In Switzerland and the EU it is only available with Business Premium seats.",
+      "signal": "OpenAI introduced Skydive for the ChatGPT desktop app on the Mac on 14 December 2026; since 18 December it has also been available on Windows. In Switzerland and the EU it is normally only available with Business Premium seats; until 2 January 2027, Business standard seats also receive up to one hour a week as a promotion.",
       "kurzbeschreibung": "Feature of the ChatGPT desktop app that operates the computer in real time by voice or text, for professionals with recurring work between applications that have no interfaces.",
       "beschreibung": "Skydive sees the screen as live video, listens through the microphone and clicks, types and switches between applications. You watch and can change direction at any time. The feature can also show markers on screen, for example to point out where to click in a piece of software. OpenAI states that tasks in the OSWorld benchmark take around two minutes instead of eleven, with accuracy similar to the previous computer control. As the model, OpenAI names the GPT-6 family.\n\nSafety checks monitor actions in real time and can block them. Before sensitive steps such as sending a message, Skydive is meant to pause briefly; the help article does not describe this step, however, and advises watching such moments yourself. Moving the mouse or keyboard pauses the feature, pressing Esc twice stops it. The macOS rights for screen recording and accessibility are required, on Windows version 2004 of Windows 10 or later, or Windows 11. Usage time is limited, with Business Premium to around five hours a week, and background listening counts towards it. Supported languages and admin controls for Business are not documented.",
       "nutzungsszenarien": [
@@ -130,7 +134,7 @@
         "Office routines: Rename and file documents, fill in forms and compile reports.",
         "Hands-free work: Prepare replies in the email client by voice and check them yourself before sending."
       ],
-      "pricing": "ChatGPT Business with a Premium seat: USD 125 per person a month or USD 100 with annual billing, around five hours of Skydive a week. Standard seats (USD 25 or 20) do not include Skydive. Pro plans (Pro 100, 200, 500) with 5, 10 or 25 hours a week, but not available in Switzerland, the EEA or the UK; the exact Pro prices could not be retrieved. Additional usage via credits. Free tier: no, Plus does not get Skydive either. CHF prices not documented.",
+      "pricing": "ChatGPT Business with a Premium seat: USD 125 per person a month or USD 100 with annual billing, around five hours of Skydive a week. Standard seats (USD 25 or 20) do not normally include Skydive; until 2 January 2027, 10 am Pacific Time, they receive up to one hour a week as a promotion, including in Switzerland and the EU. Pro plans (Pro 100, 200, 500) with 5, 10 or 25 hours a week, but not available in Switzerland, the EEA or the UK; the exact Pro prices could not be retrieved. Additional usage via credits. Free tier: no, Plus does not get Skydive either. CHF prices not documented.",
       "datenschutz": "Screen and audio: Images, video and sound from Skydive are never stored, as stated by OpenAI. Exception: if the safety checks flag a problem, OpenAI may keep a transcript, a text summary of the screen and a log of the actions. Training: OpenAI does not train on data from Skydive; chats in ChatGPT follow the normal settings, and Business data is not used for training by default. Server location: Business content is stored in the region chosen at sign-up; whether Europe applies to Business and Skydive is not documented; logs for abuse detection are always kept in the US. Policies: Data processing agreement available, SOC 2 Type II, ISO 27001, 27017, 27018 and 27701. The controller for the EEA and Switzerland is OpenAI Ireland. GDPR and Swiss FADP: The live screen often shows third-party data such as emails or client files; this belongs in the data protection impact assessment. Self-hosting is not possible.",
       "staerken": [
         "Control: Real-time operation by voice, correctable at any time.",
@@ -144,7 +148,7 @@
         "Inconsistency: Announcement and help article describe the pause before sensitive actions differently.",
         "Administration: No admin controls and no European data residency documented."
       ],
-      "einschaetzung": "Skydive pays off where people regularly move data between systems without an interface and an integration would be too expensive. Use in Switzerland requires Business Premium seats, which makes the test a budget decision rather than an experiment. A sensible pilot involves two or three people on one computer with test data, clearly defined applications and a rule that sending, deleting and paying are always triggered by a person. Client data only after the data protection impact assessment."
+      "einschaetzung": "Skydive pays off where people regularly move data between systems without an interface and an integration would be too expensive. Ongoing use in Switzerland requires Business Premium seats, which makes it a budget decision. Until 2 January 2027, the free weekly hour on standard seats allows a first test at no extra cost. A sensible pilot involves two or three people on one computer with test data, clearly defined applications and a rule that sending, deleting and paying are always triggered by a person. Client data only after the data protection impact assessment."
     },
     {
       "name": "Claude Quick Write",

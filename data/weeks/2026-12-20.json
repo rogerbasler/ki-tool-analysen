@@ -12,7 +12,14 @@
   ],
   "trend": "KI arbeitet direkt in Anwendungen, Dateien und auf dem Bildschirm, und die Rechtevergabe entscheidet über Nutzen und Risiko.",
   "quelle": "Claude",
-  "updates": null,
+  "updates": [
+    {
+      "datum": "2026-12-20",
+      "tool": "ChatGPT Skydive",
+      "text": "OpenAI gewährt bis 2. Januar 2027 auch Business-Standard-Plätzen bis zu eine Stunde Skydive pro Woche, auch in der Schweiz und der EU. Ein Pilot ist damit ohne Premium-Platz möglich; danach entfällt der Zugang ohne Upgrade.",
+      "quelle": "OpenAI. (o. D.). Skydive holiday promo. https://help.openai.com/en/articles/20001753-skydive-holiday-promo"
+    }
+  ],
   "tools": [
     {
       "kategorie": "Text",
@@ -175,7 +182,7 @@
       "name": "ChatGPT Skydive",
       "url": "https://openai.com/index/meet-skydive/",
       "bewertung": 7.3,
-      "signal": "OpenAI hat am 14. Dezember 2026 Skydive für die ChatGPT-Desktop-App auf dem Mac vorgestellt, seit 18. Dezember ist es auch unter Windows verfügbar. In der Schweiz und der EU steht es nur mit Business-Premium-Plätzen zur Verfügung.",
+      "signal": "OpenAI hat am 14. Dezember 2026 Skydive für die ChatGPT-Desktop-App auf dem Mac vorgestellt, seit 18. Dezember ist es auch unter Windows verfügbar. In der Schweiz und der EU steht es regulär nur mit Business-Premium-Plätzen zur Verfügung; bis 2. Januar 2027 erhalten aktionsweise auch Business-Standard-Plätze bis zu eine Stunde pro Woche.",
       "kurzbeschreibung": "Funktion der ChatGPT-Desktop-App, die den Computer in Echtzeit per Sprache oder Text bedient, für Fachleute mit wiederkehrender Arbeit zwischen Anwendungen ohne Schnittstellen.",
       "beschreibung": "Skydive sieht den Bildschirm als Live-Video, hört über das Mikrofon zu und klickt, tippt und wechselt zwischen Anwendungen. Man schaut dabei zu und kann die Richtung jederzeit ändern. Die Funktion kann auch Markierungen auf dem Bildschirm einblenden, etwa um zu zeigen, wo in einer Software geklickt werden muss. OpenAI gibt an, dass Aufgaben im Benchmark OSWorld rund zwei statt elf Minuten dauern, bei ähnlicher Genauigkeit wie die bisherige Computersteuerung. Als Modell nennt OpenAI die GPT-6-Familie.\n\nSicherheitsprüfungen überwachen Aktionen in Echtzeit und können sie blockieren. Vor heiklen Schritten wie dem Senden einer Nachricht soll Skydive kurz pausieren; der Hilfeartikel beschreibt diesen Schritt allerdings nicht und rät, solche Momente selbst zu beobachten. Wer Maus oder Tastatur bewegt, pausiert die Funktion, zweimal Esc stoppt sie. Nötig sind die macOS-Rechte für Bildschirmaufnahme und Bedienungshilfen, unter Windows 10 ab Version 2004 oder Windows 11. Die Nutzungszeit ist begrenzt, mit Business Premium auf rund fünf Stunden pro Woche, und Zuhören im Hintergrund zählt mit. Unterstützte Sprachen und Admin-Steuerung für Business sind nicht dokumentiert.",
       "nutzungsszenarien": [
@@ -184,7 +191,7 @@
         "Büroroutinen: Dokumente umbenennen und ablegen, Formulare ausfüllen und Berichte zusammenstellen.",
         "Freihändiges Arbeiten: Antworten im Mailprogramm per Sprache vorbereiten und vor dem Senden selbst prüfen."
       ],
-      "pricing": "ChatGPT Business mit Premium-Platz: USD 125 pro Person und Monat oder USD 100 bei jährlicher Abrechnung, rund fünf Stunden Skydive pro Woche. Standard-Plätze (USD 25 bzw. 20) enthalten Skydive nicht. Pro-Pläne (Pro 100, 200, 500) mit 5, 10 bzw. 25 Stunden pro Woche, in der Schweiz, im EWR und in Grossbritannien jedoch nicht verfügbar; die genauen Pro-Preise waren nicht abrufbar. Zusätzliche Nutzung über Credits. Free Tier: nein, auch Plus erhält Skydive nicht. CHF-Preise nicht dokumentiert.",
+      "pricing": "ChatGPT Business mit Premium-Platz: USD 125 pro Person und Monat oder USD 100 bei jährlicher Abrechnung, rund fünf Stunden Skydive pro Woche. Standard-Plätze (USD 25 bzw. 20) enthalten Skydive regulär nicht; bis 2. Januar 2027, 10 Uhr Pazifikzeit, gibt es dort aktionsweise bis zu eine Stunde pro Woche, auch in der Schweiz und der EU. Pro-Pläne (Pro 100, 200, 500) mit 5, 10 bzw. 25 Stunden pro Woche, in der Schweiz, im EWR und in Grossbritannien jedoch nicht verfügbar; die genauen Pro-Preise waren nicht abrufbar. Zusätzliche Nutzung über Credits. Free Tier: nein, auch Plus erhält Skydive nicht. CHF-Preise nicht dokumentiert.",
       "datenschutz": "Bildschirm und Audio: Bilder, Videos und Ton aus Skydive werden nach Angaben von OpenAI nie gespeichert. Ausnahme: Markieren die Sicherheitsprüfungen ein Problem, kann OpenAI ein Transkript, eine Textzusammenfassung des Bildschirms und ein Protokoll der Aktionen aufbewahren. Training: OpenAI trainiert nicht mit Daten aus Skydive; Chats in ChatGPT folgen den normalen Einstellungen, Business-Daten werden standardmässig nicht für Training genutzt. Serverstandort: Business-Inhalte werden in der beim Abschluss gewählten Region gespeichert, ob Europa für Business und Skydive gilt, ist nicht dokumentiert; Protokolle zur Missbrauchserkennung liegen immer in den USA. Policies: Auftragsverarbeitungsvertrag verfügbar, SOC 2 Typ II, ISO 27001, 27017, 27018 und 27701. Verantwortliche für EWR und Schweiz ist OpenAI Ireland. DSGVO und DSG: Der Live-Bildschirm zeigt oft Daten Dritter wie E-Mails oder Kundendossiers; das gehört in die Datenschutz-Folgenabschätzung. Self-Hosting ist nicht möglich.",
       "staerken": [
         "Steuerung: Echtzeit-Bedienung per Sprache, jederzeit korrigierbar.",
@@ -198,7 +205,7 @@
         "Widerspruch: Ankündigung und Hilfeartikel beschreiben die Pause vor heiklen Aktionen unterschiedlich.",
         "Verwaltung: Keine Admin-Steuerung und keine Europa-Datenresidenz dokumentiert."
       ],
-      "einschaetzung": "Skydive lohnt sich dort, wo Menschen regelmässig Daten zwischen Systemen ohne Schnittstelle übertragen und eine Integration zu teuer wäre. Für den Einsatz in der Schweiz braucht es Business-Premium-Plätze; damit ist der Test eine Budgetfrage, keine Spielerei. Sinnvoll ist ein Pilot mit zwei oder drei Personen auf einem Rechner mit Testdaten, klar definierten Anwendungen und einer Regel, dass Senden, Löschen und Bezahlen immer selbst ausgelöst werden. Kundendaten erst nach der Datenschutz-Folgenabschätzung.",
+      "einschaetzung": "Skydive lohnt sich dort, wo Menschen regelmässig Daten zwischen Systemen ohne Schnittstelle übertragen und eine Integration zu teuer wäre. Für den dauerhaften Einsatz in der Schweiz braucht es Business-Premium-Plätze, damit ist es eine Budgetfrage. Bis 2. Januar 2027 erlaubt die Gratisstunde pro Woche auf Standard-Plätzen einen ersten Test ohne Zusatzkosten. Sinnvoll ist ein Pilot mit zwei oder drei Personen auf einem Rechner mit Testdaten, klar definierten Anwendungen und einer Regel, dass Senden, Löschen und Bezahlen immer selbst ausgelöst werden. Kundendaten erst nach der Datenschutz-Folgenabschätzung.",
       "quellen": [
         "OpenAI. (2026, 14. Dezember). Meet Skydive. https://openai.com/index/meet-skydive/",
         "OpenAI. (o. D.). Using Skydive on Mac and Windows. https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac",
@@ -207,7 +214,8 @@
         "OpenAI. (o. D.). Where your ChatGPT Business content is stored. https://help.openai.com/en/articles/20001418-where-your-chatgpt-business-content-is-stored",
         "OpenAI. (o. D.). Business data privacy, security, and compliance. https://openai.com/business-data/",
         "OpenAI. (2026, 24. August). EU privacy policy. https://openai.com/policies/eu-privacy-policy/",
-        "Watson, S. (2026, 15. Dezember). OpenAI launches Skydive to control your Mac in real time with ChatGPT. The Mac Observer. https://www.macobserver.com/news/openai-launches-skydive-to-control-your-mac-in-real-time-with-chatgpt/"
+        "Watson, S. (2026, 15. Dezember). OpenAI launches Skydive to control your Mac in real time with ChatGPT. The Mac Observer. https://www.macobserver.com/news/openai-launches-skydive-to-control-your-mac-in-real-time-with-chatgpt/",
+        "OpenAI. (o. D.). Skydive holiday promo. https://help.openai.com/en/articles/20001753-skydive-holiday-promo"
       ]
     },
     {

@@ -14,6 +14,8 @@ KI verlässt in dieser Woche das Chatfenster und arbeitet dort, wo Menschen arbe
 
 **Trend:** KI arbeitet direkt in Anwendungen, Dateien und auf dem Bildschirm, und die Rechtevergabe entscheidet über Nutzen und Risiko.
 
+**Update vom 20. Dezember 2026, ChatGPT Skydive:** OpenAI gewährt bis 2. Januar 2027 auch Business-Standard-Plätzen bis zu eine Stunde Skydive pro Woche, auch in der Schweiz und der EU. Ein Pilot ist damit ohne Premium-Platz möglich; danach entfällt der Zugang ohne Upgrade.
+
 | Kategorie | Tool | Relevanz |
 |---|---|---:|
 | Text | Gemini 4 Helium | 7,8/10 |
@@ -238,7 +240,7 @@ Hydra 1 Flash richtet sich an Kanzleien, Beratungen und Research-Teams mit eigen
 **Kategorie:** Agents  
 **Relevanzbewertung:** 7,3/10  
 **Website:** https://openai.com/index/meet-skydive/  
-**Aktualitätssignal:** OpenAI hat am 14. Dezember 2026 Skydive für die ChatGPT-Desktop-App auf dem Mac vorgestellt, seit 18. Dezember ist es auch unter Windows verfügbar. In der Schweiz und der EU steht es nur mit Business-Premium-Plätzen zur Verfügung.
+**Aktualitätssignal:** OpenAI hat am 14. Dezember 2026 Skydive für die ChatGPT-Desktop-App auf dem Mac vorgestellt, seit 18. Dezember ist es auch unter Windows verfügbar. In der Schweiz und der EU steht es regulär nur mit Business-Premium-Plätzen zur Verfügung; bis 2. Januar 2027 erhalten aktionsweise auch Business-Standard-Plätze bis zu eine Stunde pro Woche.
 
 ### Kurzbeschreibung
 
@@ -257,7 +259,7 @@ Sicherheitsprüfungen überwachen Aktionen in Echtzeit und können sie blockiere
 
 ### Pricing
 
-ChatGPT Business mit Premium-Platz: USD 125 pro Person und Monat oder USD 100 bei jährlicher Abrechnung, rund fünf Stunden Skydive pro Woche. Standard-Plätze (USD 25 bzw. 20) enthalten Skydive nicht. Pro-Pläne (Pro 100, 200, 500) mit 5, 10 bzw. 25 Stunden pro Woche, in der Schweiz, im EWR und in Grossbritannien jedoch nicht verfügbar; die genauen Pro-Preise waren nicht abrufbar. Zusätzliche Nutzung über Credits. Free Tier: nein, auch Plus erhält Skydive nicht. CHF-Preise nicht dokumentiert.
+ChatGPT Business mit Premium-Platz: USD 125 pro Person und Monat oder USD 100 bei jährlicher Abrechnung, rund fünf Stunden Skydive pro Woche. Standard-Plätze (USD 25 bzw. 20) enthalten Skydive regulär nicht; bis 2. Januar 2027, 10 Uhr Pazifikzeit, gibt es dort aktionsweise bis zu eine Stunde pro Woche, auch in der Schweiz und der EU. Pro-Pläne (Pro 100, 200, 500) mit 5, 10 bzw. 25 Stunden pro Woche, in der Schweiz, im EWR und in Grossbritannien jedoch nicht verfügbar; die genauen Pro-Preise waren nicht abrufbar. Zusätzliche Nutzung über Credits. Free Tier: nein, auch Plus erhält Skydive nicht. CHF-Preise nicht dokumentiert.
 
 ### Datenschutz
 
@@ -279,7 +281,7 @@ Bildschirm und Audio: Bilder, Videos und Ton aus Skydive werden nach Angaben von
 
 ### Einschätzung für die Praxis
 
-Skydive lohnt sich dort, wo Menschen regelmässig Daten zwischen Systemen ohne Schnittstelle übertragen und eine Integration zu teuer wäre. Für den Einsatz in der Schweiz braucht es Business-Premium-Plätze; damit ist der Test eine Budgetfrage, keine Spielerei. Sinnvoll ist ein Pilot mit zwei oder drei Personen auf einem Rechner mit Testdaten, klar definierten Anwendungen und einer Regel, dass Senden, Löschen und Bezahlen immer selbst ausgelöst werden. Kundendaten erst nach der Datenschutz-Folgenabschätzung.
+Skydive lohnt sich dort, wo Menschen regelmässig Daten zwischen Systemen ohne Schnittstelle übertragen und eine Integration zu teuer wäre. Für den dauerhaften Einsatz in der Schweiz braucht es Business-Premium-Plätze, damit ist es eine Budgetfrage. Bis 2. Januar 2027 erlaubt die Gratisstunde pro Woche auf Standard-Plätzen einen ersten Test ohne Zusatzkosten. Sinnvoll ist ein Pilot mit zwei oder drei Personen auf einem Rechner mit Testdaten, klar definierten Anwendungen und einer Regel, dass Senden, Löschen und Bezahlen immer selbst ausgelöst werden. Kundendaten erst nach der Datenschutz-Folgenabschätzung.
 
 **Relevanzbewertung:** 7,3/10
 
@@ -369,6 +371,7 @@ Quick Write ist für Selbständige und Einzelpersonen interessant, die viel schr
 - OpenAI. (2026, 14. Dezember). Meet Skydive. https://openai.com/index/meet-skydive/
 - OpenAI. (2026, 24. August). EU privacy policy. https://openai.com/policies/eu-privacy-policy/
 - OpenAI. (o. D.). Business data privacy, security, and compliance. https://openai.com/business-data/
+- OpenAI. (o. D.). Skydive holiday promo. https://help.openai.com/en/articles/20001753-skydive-holiday-promo
 - OpenAI. (o. D.). Skydive. https://learn.chatgpt.com/docs/features/skydive
 - OpenAI. (o. D.). Using Skydive on Mac and Windows. https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac
 - OpenAI. (o. D.). Where your ChatGPT Business content is stored. https://help.openai.com/en/articles/20001418-where-your-chatgpt-business-content-is-stored

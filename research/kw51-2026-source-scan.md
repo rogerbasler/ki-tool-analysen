@@ -75,3 +75,16 @@ Geprüft wurden alle sechs Tools auf Änderungen seit der Erstellung der Ausgabe
 | Claude Quick Write | Claude-Changelog, Websuche (TechCrunch, 9to5Mac) | Weiterhin Beta, letzte Einträge vom 17.12. Keine Änderung. |
 
 Ergebnis: kein Update.
+
+## Nachprüfung vom 20. Dezember 2026, 12:17 Uhr (Update-Lauf)
+
+| Tool | Geprüft | Befund |
+|---|---|---|
+| Gemini 4 Helium | Websuche (9to5Google, The New Stack, TestingCatalog) | Nur Berichte zum bekannten Launch. Keine Änderung. |
+| Lyria 4 | Websuche (9to5Google, Android Headlines, DJ Mag, Digital Applied) | Nur Berichte zum bekannten Launch. Keine Änderung. |
+| Box Plugin for Claude | Websuche (SiliconANGLE, Techzine, Box-Blog, Claude Marketplace) | Nur Berichte zur bekannten Ankündigung. Keine Änderung. |
+| Hydra 1 Flash | Websuche (Vals AI, Android Headlines, aiwiki) | Nur Berichte zum bekannten Release. Keine Änderung. |
+| ChatGPT Skydive | OpenAI-Hilfeartikel "Skydive holiday promo" (de-de, th-th; vor kurzem aktualisiert), Websuche | Neu: Bis 2. Januar 2027, 10 Uhr PT, erhalten Business-Standard-Plätze überall, wo Business verfügbar ist (also auch CH/EU), bis zu eine Stunde Skydive pro Woche; Plus nur ausserhalb EWR, UK, CH. Verändert die Aussage "Standard-Plätze enthalten Skydive nicht". Offizielle Quelle. **Update 1.** |
+| Claude Quick Write | Claude-Changelog, Websuche (Digital Trends, 9to5Mac, WinBuzzer) | Weiterhin Beta, keine neuen Einträge. Keine Änderung. |
+
+Ergebnis: Update 1 zu ChatGPT Skydive.
